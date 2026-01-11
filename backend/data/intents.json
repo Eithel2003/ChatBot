@@ -1,0 +1,62 @@
+[
+  {
+    "intent": "saludo",
+    "keywords": ["hola", "buenas", "hey", "saludos"],
+    "response": "¡Hola! ¿En qué puedo ayudarte?"
+  },
+  {
+    "intent": "despedida",
+    "keywords": ["adios", "chao", "hasta luego","hasta la proxima"],
+    "response": "¡Hasta luego! Que tengas un excelente día."
+  },
+  {
+    "intent": "horario",
+    "keywords": ["horario", "abren", "cierran", "atienden"],
+    "response": "Nuestro horario es de lunes a viernes de 8am a 5pm."
+  },
+  {
+    "intent": "ubicacion",
+    "keywords": ["ubicacion", "direccion", "donde estan","donde se ubican"],
+    "response": "Estamos ubicados en Heredia frente al parque"
+  },
+  {
+    "intent": "contacto",
+    "keywords": ["contacto", "telefono", "correo", "email"],
+    "response": "Puedes contactarnos al correo eithel.nunez@gmail.com"
+  },
+  {
+    "intent": "servicios",
+    "keywords": ["servicios", "ofrecen", "hacen"],
+    "response": "Ofrecemos soluciones tecnológicas a la medida"
+  },
+  {
+    "intent": "soporte",
+    "keywords": ["soporte", "ayuda", "problema","inconveniente"],
+    "response": "Nuestro equipo de soporte está listo para ayudarte."
+  },
+  {
+    "intent": "precios",
+    "keywords": ["precio", "costo", "tarifa", "vale","cuanto vale"],
+    "response": "Los precios varían según el servicio requerido."
+  },
+  {
+    "intent": "tecnologia",
+    "keywords": ["tecnologia", "lenguajes", "que usan"],
+    "response": "Trabajamos con tecnologías web modernas como React y Node.js."
+  },
+  {
+    "intent": "seguridad",
+    "keywords": ["seguridad", "datos", "privacidad"],
+    "response": "La seguridad de la información es una de nuestras prioridades."
+  },
+  {
+    "intent": "empresa",
+    "keywords": ["empresa", "quienes son", "nosotros", "ustedes son"],
+    "response": "Somos una empresa dedicada a soluciones tecnológicas innovadoras."
+  },
+  {
+    "intent": "acerca",
+    "keywords": ["opciones", "puedo preguntar", "que hacen"],
+    "response": "Puedes preguntarme sobre horario, servicios, contacto o ubicación."
+  }
+]
